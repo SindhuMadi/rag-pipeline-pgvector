@@ -42,12 +42,12 @@ def retrieve(conn, model, question, size, overlap, exclude_topics = [], k=3):
     return rows
 
 
-conn = psycopg.connect(**DB, autocommit=True)
-register_vector(conn)
+#conn = psycopg.connect(**DB, autocommit=True)
+#register_vector(conn)
 
-model = SentenceTransformer("all-MiniLM-L6-v2")
-question = "Data lake vs delta lake which is effective?"
+#model = SentenceTransformer("all-MiniLM-L6-v2")
+#question = "Data lake vs delta lake which is effective?"
 
-results = retrieve(conn, model, question, size=500, overlap = 75, exclude_topics=["interviews","slides"])
+#results = retrieve(conn, model, question, size=500, overlap = 75, exclude_topics=["interviews","slides"])
 
-print(results)
+#print(results)
