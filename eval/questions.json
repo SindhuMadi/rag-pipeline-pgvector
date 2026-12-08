@@ -33,5 +33,5 @@
 
    {"question": "How does stream processing differ from batch processing in when and how data is handled?",
    "expected_sources": ["data/raw/guides/Batch , Stream and real time processing.pdf","data/raw/guides/Data engineering Guide.pdf"],
-    "must_contain": ["processed offline", "batches or groups"]}
+    "must_contain": ["all at once", "low latency"]}
 ]
