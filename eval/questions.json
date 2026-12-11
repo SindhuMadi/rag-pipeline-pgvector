@@ -1,37 +1,49 @@
 [
   {"question": "How is the data handled in stream processing?",
-   "expected_sources": ["data/raw/guides/Batch , Stream and real time processing.pdf","data/raw/guides/Data engineering Guide.pdf"],
-    "must_contain": ["continuous stream", "as it is generated"]},
+   "expected_sources": ["data/raw/guides/Batch , Stream and real time processing.pdf", "data/raw/guides/Data engineering Guide.pdf"],
+   "must_contain": ["continuous stream", "as it arrives", "as it is generated"]},
 
   {"question": "How does Delta Lake's internal architecture keep a table consistent when many pipelines write to it at once?",
-   "expected_sources": ["data/raw/papers/A-Lakehouse-Implementation-using-Delta-Lake-1.pdf", "data/raw/papers/p3411-armbrust.pdf"]},
+   "expected_sources": ["data/raw/papers/A-Lakehouse-Implementation-using-Delta-Lake-1.pdf", "data/raw/papers/p3411-armbrust.pdf"],
+   "must_contain": ["serializab", "optimistic concurrency"]},
 
   {"question": "What optimizations does Databricks provide to improve BI workload performance?",
-   "expected_sources": ["data/raw/papers/p3411-armbrust.pdf", "data/raw/papers/cidr2021_paper17.pdf"]},
+   "expected_sources": ["data/raw/papers/p3411-armbrust.pdf", "data/raw/papers/cidr2021_paper17.pdf"],
+   "must_contain": ["data skipping", "auxiliary data", "zone maps", "vectorized execution engine"]},
 
   {"question": "How does Kafka achieve efficient message delivery?",
-   "expected_sources": ["data/raw/papers/Kafka.pdf"]},
+   "expected_sources": ["data/raw/papers/Kafka.pdf"],
+   "must_contain": ["sendfile", "page cache", "simple storage", "stateless broker"]},
 
-  {"question": "What are the different components used in Azure Databricks to structure, access, and manage data?",
-   "expected_sources": ["data/raw/guides/Data engineering Guide.pdf"]},
+  {"question": "Which open source projects were originally created by Databricks employees?",
+   "expected_sources": ["data/raw/guides/Data engineering Guide.pdf"],
+   "must_contain": ["redash", "delta sharing"]},
 
-  {"question": "How does Google Kubernetes Engine ensure application availability, scalability, security, and simplified infrastructure management?",
-   "expected_sources": ["data/raw/slides/CoursePresentation-GoogleCloudProfessionalCloudArchitect.pdf", "data/raw/slides/CoursePresentation-GoogleCertifiedAssociateCloudEngineer.pdf"]},
+  {"question": "How does Google Kubernetes Engine reduce operational work for running clusters?",
+   "expected_sources": ["data/raw/slides/CoursePresentation-GoogleCloudProfessionalCloudArchitect.pdf", "data/raw/slides/CoursePresentation-GoogleCertifiedAssociateCloudEngineer.pdf"],
+   "must_contain": ["cluster autoscaling", "hardened os"]},
 
   {"question": "What is continuous integration in the context of data engineering?",
    "expected_sources": ["data/raw/guides/Data engineering Guide.pdf", "data/raw/guides/oreilly-technical-guide-understanding-etl.pdf"],
-    "must_contain": ["central repository"]},
+   "must_contain": ["central repository", "integrate and deploy your code"]},
 
-  {"question": "What problem with data lakes was Delta Lake designed to fix?",
-   "expected_sources": ["data/raw/guides/The-Data-Lakehouse-Platform-For-Dummies-1.pdf", "data/raw/papers/A-Lakehouse-Implementation-using-Delta-Lake-1.pdf", "data/raw/papers/p3411-armbrust.pdf"]},
+   {"question": "What problem with data lakes was Delta Lake designed to fix?",
+   "expected_sources": ["data/raw/guides/The-Data-Lakehouse-Platform-For-Dummies-1.pdf", "data/raw/papers/A-Lakehouse-Implementation-using-Delta-Lake-1.pdf", "data/raw/papers/p3411-armbrust.pdf"],
+   "must_contain": ["data reliability problems", "data swamps", "problems encountered with data lakes", "partial writes", "partial updates", "lack critical features"]},
 
-  {"question": "How does Databricks track machine learning models and control who can access AI assets?",
-   "expected_sources": ["data/raw/guides/databricks-etl-to-gen-ai.pdf"]},
+   {"question": "How does Databricks track machine learning experiments and manage model versions?",
+   "expected_sources": ["data/raw/guides/databricks-etl-to-gen-ai.pdf"],
+   "must_contain": ["managed mlflow", "experiment tracking", "model registry"]},
+
+  {"question": "How does Databricks control who can access registered ML models?",
+   "expected_sources": ["data/raw/guides/databricks-etl-to-gen-ai.pdf"],
+   "must_contain": ["granular access", "access and permission"]},
 
   {"question": "What three properties does the paper say will define the architecture that replaces the data warehouse?",
-   "expected_sources": ["data/raw/papers/cidr2021_paper17.pdf"]},
+   "expected_sources": ["data/raw/papers/cidr2021_paper17.pdf"],
+   "must_contain": ["open direct", "machine learning and data science"]},
 
-   {"question": "How does stream processing differ from batch processing in when and how data is handled?",
-   "expected_sources": ["data/raw/guides/Batch , Stream and real time processing.pdf","data/raw/guides/Data engineering Guide.pdf"],
-    "must_contain": ["all at once", "low latency"]}
+  {"question": "How does stream processing differ from batch processing in when and how data is handled?",
+   "expected_sources": ["data/raw/guides/Batch , Stream and real time processing.pdf", "data/raw/guides/Data engineering Guide.pdf"],
+   "must_contain": ["all at once", "low latency"]}
 ]
